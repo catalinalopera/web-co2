@@ -8,73 +8,65 @@
 </head>
 <body>
 <nav class="barra"><a class="marca" href="index.html">Huella en Ruta</a>
-<div><a href="#problema">El problema</a><a href="#metodo">Cómo funciona</a><a href="#alternativas">Alternativas</a><a href="medir.html">Medir mi huella</a></div></nav>
+<div><a href="#metodo">Cómo funciona</a><a href="#alternativas">Alternativas</a><a href="medir.html">Medir mi huella</a><a href="agente.html">Agente</a></div></nav>
 
-<header class="portada">
-  <h1>Cada trayecto deja una huella. Conozca la suya y redúzcala.</h1>
-  <p>Estime el CO2 de sus recorridos en vehículo y arme un plan a su medida.</p>
-  <a class="boton" href="medir.html">Medir mi huella</a>
-</header>
-
-<section id="problema">
-  <h2>El problema: lo que no se ve, no se gestiona</h2>
-  <p>Sabemos cuánto cuesta llenar el tanque, pero rara vez cuánto dióxido de carbono (CO2) producen nuestros recorridos. Sin esa cifra es difícil decidir qué cambiar y comprobar si el cambio sirve.</p>
-  <div class="tarjeta"><p><strong>Ejemplo ilustrativo:</strong> un vehículo que emite 200 g por km y recorre 20 km diarios, 5 días a la semana, genera cerca de</p>
-  <span class="cifra">87 kg de CO2 al mes</span></div>
+<section class="heroe">
+  <div>
+    <h1>¿Cuánto CO2 deja su ruta diaria?</h1>
+    <p>Estime la huella de sus recorridos en vehículo y arme un plan para reducirla.</p>
+    <a class="boton" href="medir.html">Medir mi huella</a>
+  </div>
+  <div class="tablero">
+    <label for="ruta">Mueva la distancia diaria: <output id="kmv">20</output> km</label>
+    <input id="ruta" type="range" min="1" max="100" value="20">
+    <span class="cifra" id="kg">87</span>
+    <span>kg de CO2 al mes</span>
+    <small>Ejemplo ilustrativo: 200 g por km, 5 días a la semana. Para su vehículo, use «Medir mi huella».</small>
+  </div>
 </section>
 
 <section id="metodo">
-  <h2>Cuatro pasos</h2>
-  <div class="rejilla">
-    <div class="tarjeta"><h3>1. Medir</h3><p>Ingrese los datos de su vehículo y sus recorridos.</p></div>
-    <div class="tarjeta"><h3>2. Entender</h3><p>Un modelo de inteligencia artificial estima la emisión y la convierte en su huella mensual.</p></div>
-    <div class="tarjeta"><h3>3. Planear</h3><p>Simule cuántos días puede dejar el vehículo y con cuántas personas compartirlo.</p></div>
-    <div class="tarjeta"><h3>4. Seguir</h3><p>Anote el resultado, aplique el plan y vuelva a medir el mes siguiente.</p></div>
-  </div>
+  <h2>De la ruta al plan</h2>
+  <ol class="via">
+    <li><h3>Medir</h3>Ingrese los datos de su vehículo y sus recorridos.</li>
+    <li><h3>Entender</h3>Un modelo de inteligencia artificial estima su huella.</li>
+    <li><h3>Planear</h3>Simule días sin vehículo y viajes compartidos.</li>
+    <li><h3>Seguir</h3>Anote el resultado y vuelva a medir el mes siguiente.</li>
+  </ol>
 </section>
 
 <section id="alternativas">
-  <h2>Alternativas para reducir</h2>
-  <div class="rejilla">
-    <div class="tarjeta"><h3>Caminar o usar bicicleta</h3><p>No generan emisiones de escape. Son útiles en trayectos cortos.</p></div>
-    <div class="tarjeta"><h3>Compartir el vehículo</h3><p>Si reemplaza otros viajes en carro, la emisión se reparte entre los ocupantes.</p></div>
-    <div class="tarjeta"><h3>Usar transporte público</h3><p>Transporta muchas personas a la vez. Aquí aún no se calcula su huella.</p></div>
-    <div class="tarjeta"><h3>Cuidar el vehículo y la conducción</h3><p>Llantas bien infladas, mantenimiento al día y aceleración suave ayudan a consumir menos.</p></div>
-  </div>
-</section>
-
-<section>
-  <h2>¿Para quién es?</h2>
-  <div class="rejilla">
-    <div class="tarjeta"><h3>Personas</h3><p>Quienes se desplazan a diario y quieren decidir con un dato.</p></div>
-    <div class="tarjeta"><h3>Equipos y organizaciones</h3><p>Quienes promueven retos de movilidad entre sus integrantes.</p></div>
-    <div class="tarjeta"><h3>Aulas</h3><p>Docentes y estudiantes que relacionan datos, IA y ambiente.</p></div>
+  <h2>Formas de reducir</h2>
+  <div class="lista">
+    <div><h3>Caminar o usar bicicleta</h3><p>No generan emisiones de escape y sirven para trayectos cortos.</p></div>
+    <div><h3>Compartir el vehículo</h3><p>Si reemplaza otros viajes en carro, la emisión se reparte.</p></div>
+    <div><h3>Usar transporte público</h3><p>Mueve muchas personas a la vez. Aquí aún no se calcula su huella.</p></div>
+    <div><h3>Cuidar vehículo y conducción</h3><p>Llantas bien infladas, mantenimiento y aceleración suave ayudan a consumir menos.</p></div>
   </div>
 </section>
 
 <section>
   <h2>Marco normativo en Colombia</h2>
-  <ul>
-    <li><strong>Ley 2169 de 2021:</strong> metas de reducción de gases de efecto invernadero y carbono neutralidad a 2050.</li>
-    <li><strong>Ley 1811 de 2016:</strong> incentivos al uso de la bicicleta como medio de transporte.</li>
-    <li><strong>Ley 1964 de 2019:</strong> promoción de vehículos eléctricos.</li>
-  </ul>
+  <div class="lista">
+    <div><h3>Ley 2169 de 2021</h3><p>Metas de reducción de emisiones y carbono neutralidad a 2050.</p></div>
+    <div><h3>Ley 1811 de 2016</h3><p>Incentivos al uso de la bicicleta.</p></div>
+    <div><h3>Ley 1964 de 2019</h3><p>Promoción de vehículos eléctricos.</p></div>
+    <div><h3>Alcance del modelo</h3><p>Estima, no certifica. Aplica a vehículos de combustión, ignora el tipo de combustible y se entrenó con datos de Canadá.</p></div>
+  </div>
 </section>
 
-<section>
-  <h2>Transparencia</h2>
-  <ul>
-    <li>Los resultados son estimaciones, no certificaciones.</li>
-    <li>El modelo aplica a vehículos de combustión, no conoce el tipo de combustible y se entrenó con datos de Canadá.</li>
-    <li>No se piden nombres ni placas. A la API solo se envían cilindraje, cilindros y consumo.</li>
-  </ul>
-</section>
-
-<section class="cierre">
-  <h2>Empiece con su trayecto de hoy</h2>
-  <a class="boton" href="medir.html">Medir mi huella</a>
-  <p>Próxima fase: un agente que acompañe su plan conversando con usted.</p>
-</section>
-<footer>Huella en Ruta · Proyecto educativo</footer>
+<div class="franja"><section>
+  <h2>Un agente para acompañar su plan</h2>
+  <p>Está en preparación. Conozca lo que podrá hacer.</p>
+  <a class="boton" href="agente.html">Conocer el agente</a>
+</section></div>
+<footer>Huella en Ruta, proyecto educativo. No se piden nombres ni placas.</footer>
+<script>
+const ruta = document.getElementById("ruta");
+ruta.addEventListener("input", () => {
+  document.getElementById("kmv").textContent = ruta.value;
+  document.getElementById("kg").textContent = Math.round(200 * ruta.value * 5 * 52 / 12 / 1000);
+});
+</script>
 </body>
 </html>
