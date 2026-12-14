@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,sans-serif;margin:0;background:#f5f8f5;color:#1b2a22;line-height:1.6}
+.barra{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding:.8rem 1.2rem;background:#0f3d26}
+.barra a{color:#fff;text-decoration:none;margin-right:1rem}
+.marca{font-weight:700;font-size:1.15rem}
+.portada{background:linear-gradient(135deg,#0f3d26,#1f7a4d);color:#fff;text-align:center;padding:4rem 1.2rem}
+.portada h1{font-size:clamp(1.8rem,5vw,3rem);line-height:1.2;margin:0 auto 1rem;max-width:40rem}
+.boton{display:inline-block;background:#c6f06b;color:#0f3d26;border:0;border-radius:2rem;padding:.8rem 1.6rem;font-size:1rem;font-weight:700;text-decoration:none;cursor:pointer}
+section{max-width:60rem;margin:auto;padding:2.5rem 1.2rem 0}
+h2{color:#0f3d26;line-height:1.25}
+h3{margin:0 0 .3rem}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.tarjeta{background:#fff;border:1px solid #d6e3da;border-radius:.8rem;padding:1.2rem}
+.cifra{display:block;font-size:2rem;font-weight:800;color:#1f7a4d}
+.cierre{text-align:center}
+footer{margin-top:3rem;padding:1.5rem;background:#0f3d26;color:#dfeee4;text-align:center;font-size:.9rem}
+.estrecho{max-width:34rem}
+label{display:block;margin-top:1rem}
+input{display:block;width:100%;padding:.6rem;font-size:1rem;border:1px solid #a9bdb0;border-radius:.4rem}
+form .boton{margin-top:1.5rem;width:100%}
+[hidden]{display:none}
